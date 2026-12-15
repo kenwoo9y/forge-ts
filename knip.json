@@ -18,7 +18,7 @@
     "apps/mobile": {
       "metro": false,
       "entry": ["metro.config.js", "postcss.config.js", "webpack.dependency-cruiser.cjs"],
-      "ignoreDependencies": ["react-native-css-interop"]
+      "ignoreDependencies": ["react-native-css-interop", "@react-native/metro-config"]
     },
     "infra": {
       "entry": ["bin/infra.ts"]
