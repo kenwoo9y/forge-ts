@@ -47,7 +47,7 @@
     "@storybook/react-vite": "^11.0.3",
     "@types/react": "~19.3.0",
     "@vitejs/plugin-react": "^6.2.1",
-    "babel-preset-expo": "~58.0.30",
+    "babel-preset-expo": "~58.0.31",
     "storybook": "^11.0.3",
     "typescript": "~7.0.2",
     "vite": "^8.4.2"
