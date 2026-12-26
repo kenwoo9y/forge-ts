@@ -9,6 +9,18 @@ updates:
       - dependency-type: "all"
     open-pull-requests-limit: 5
     versioning-strategy: "increase"
+    ignore:
+      # The root entry also updates apps/mobile. React for apps/web is handled by its own entry below
+      - dependency-name: "react"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
+          - "version-update:semver-patch"
+      - dependency-name: "react-dom"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
+          - "version-update:semver-patch"
 
   # API application
   - package-ecosystem: "npm"
@@ -23,6 +35,12 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 3
+    groups:
+      # react-dom requires a matching react version, so update them in one PR
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
 
   # Mobile application
   - package-ecosystem: "npm"
@@ -30,6 +48,18 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 3
+    ignore:
+      # React must match the version pinned by the Expo SDK; bump it together with Expo
+      - dependency-name: "react"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
+          - "version-update:semver-patch"
+      - dependency-name: "react-dom"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
+          - "version-update:semver-patch"
 
   # Infrastructure (CDK)
   - package-ecosystem: "npm"
