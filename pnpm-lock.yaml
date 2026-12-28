@@ -662,8 +662,8 @@ packages:
     peerDependencies:
       '@babel/core': ^7.0.0
 
-  '@babel/helper-create-regexp-features-plugin@7.29.14':
-    resolution: {integrity: sha512-nKvzhuLMMnFHHsENpUZh4N2e+LqnKDgT0SMibSyv8aW8FqGKWMqLO/zdnRjAYcruH9At6LVicWg7DgTc6IPzNg==}
+  '@babel/helper-create-regexp-features-plugin@7.29.20':
+    resolution: {integrity: sha512-VV8kHpBHYpG7NivtWcr5dOz9QwBjWACcxYV0/LWP56PMU3TWl2w2h121ExKnEHKQuA5mov5cuEWlYOg1tEC9Aw==}
     engines: {node: '>=6.9.0'}
     peerDependencies:
       '@babel/core': ^7.0.0
@@ -7318,7 +7318,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-create-regexp-features-plugin@7.29.14(@babel/core@7.29.17(supports-color@8.1.1))':
+  '@babel/helper-create-regexp-features-plugin@7.29.20(@babel/core@7.29.17(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
       '@babel/helper-annotate-as-pure': 7.29.17
@@ -7572,7 +7572,7 @@ snapshots:
   '@babel/plugin-transform-named-capturing-groups-regex@7.29.7(@babel/core@7.29.17(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
-      '@babel/helper-create-regexp-features-plugin': 7.29.14(@babel/core@7.29.17(supports-color@8.1.1))
+      '@babel/helper-create-regexp-features-plugin': 7.29.20(@babel/core@7.29.17(supports-color@8.1.1))
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-transform-nullish-coalescing-operator@7.29.7(@babel/core@7.29.17(supports-color@8.1.1))':
@@ -7709,7 +7709,7 @@ snapshots:
   '@babel/plugin-transform-unicode-regex@7.29.7(@babel/core@7.29.17(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
-      '@babel/helper-create-regexp-features-plugin': 7.29.14(@babel/core@7.29.17(supports-color@8.1.1))
+      '@babel/helper-create-regexp-features-plugin': 7.29.20(@babel/core@7.29.17(supports-color@8.1.1))
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/preset-typescript@7.29.7(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)':
